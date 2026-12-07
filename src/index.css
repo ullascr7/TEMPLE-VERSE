@@ -1,0 +1,54 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Noto Sans Kannada", serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #fbf8f2;
+    color: #1c1917;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Museum architectural lattice patterns inspired by carved stone jali screens */
+.heritage-lattice-dark {
+  background-color: #120f0d;
+  background-image: url("data:image/svg+xml,%3Csvg width='52' height='52' viewBox='0 0 52 52' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C89232' stroke-opacity='0.09' stroke-width='0.75'%3E%3Cpath d='M26 2L50 26L26 50L2 26Z'/%3E%3Ccircle cx='26' cy='26' r='6.5'/%3E%3Cpath d='M26 8V14M26 38V44M8 26H14M38 26H44'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.heritage-lattice-light {
+  background-color: #f3ece0;
+  background-image: url("data:image/svg+xml,%3Csvg width='52' height='52' viewBox='0 0 52 52' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%239A7026' stroke-opacity='0.065' stroke-width='0.75'%3E%3Cpath d='M26 2L50 26L26 50L2 26Z'/%3E%3Ccircle cx='26' cy='26' r='5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.sanctuary-glow {
+  background-image: radial-gradient(ellipse at 20% 25%, rgba(200, 146, 50, 0.2), transparent 55%),
+    radial-gradient(ellipse at 85% 75%, rgba(158, 42, 27, 0.16), transparent 55%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Ensure Leaflet map tiles and controls sit cleanly within page z-index */
+.leaflet-container {
+  font-family: var(--font-sans);
+  z-index: 1;
+}

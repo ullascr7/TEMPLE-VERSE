@@ -1,0 +1,6 @@
+{
+  "name": "TempleVerse India",
+  "description": "Discover India's Temple Heritage — A bilingual English and Kannada digital archive exploring temple history, architecture, inscriptions, and sacred geography.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
